@@ -1,0 +1,43 @@
+# Private agent teamwork & orchestration workspace (never commit)
+.agents/
+
+# Upstream installer archives, macOS app bundles, and disk images
+DMG/
+*.dmg
+*.app/
+*.img
+*.pkg
+
+# Local AI model weights & binaries (downloaded on-device at runtime)
+*.litertlm
+*.task
+*.tflite
+*.gguf
+*.bin
+*.onnx
+
+# Android signing credentials & local machine paths
+*.keystore
+*.jks
+*.p12
+keystore.properties
+local.properties
+
+# Built Android packages (distributed via GitHub Releases, not git source)
+*.apk
+*.aab
+*.apks
+*.xapk
+
+# Gradle, Android Studio, and build outputs
+.gradle/
+build/
+*/build/
+**/build/
+.idea/
+*.iml
+.cxx/
+.kotlin/
+captures/
+*.hprof
+.DS_Store
